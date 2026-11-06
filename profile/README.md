@@ -1,6 +1,6 @@
-# [CubDen](https://cubden.app)
+# [CubDen](https://den.cubcloud.ai)
 
-<img src="https://cubden.biz/wp-content/uploads/2026/03/cubden-command-center-entrance-new.jpg" alt="CubDen Command Center entrance" width="100%">
+<img src="https://api.cubcloud.ai/wp-content/uploads/2026/03/cubden-command-center-entrance-new.jpg" alt="CubDen Command Center entrance" width="100%">
 
 **CubDen** is a platform for [CubCloud AI](https://cubcloud.ai): private, sovereign, distributed AI.
 
